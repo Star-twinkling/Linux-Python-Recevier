@@ -1,0 +1,5 @@
+﻿id,date,user,pc,to,cc,bcc,from,size,attachments
+eafef953-6aed-478f-9807-d951dbb834fe,2026-04-02T14:38:14+08:00,alice,yxyuan-VirtualBox,"bob@corp.local,hr@corp.local",manager@corp.local,audit@corp.local,alice@corp.local,474,0
+2d456cbd-49cd-46a3-b6ec-7a9999a088ed,2026-04-02T15:44:02.355+08:00,alice,yxyuan-VirtualBox,"bob@corp.local,hr@corp.local",manager@corp.local,audit@corp.local,alice@corp.local,494,0
+0deece81-9273-44dd-b983-430cdf7df6c3,2026-04-02T15:44:16.397+08:00,alice,yxyuan-VirtualBox,"bob@corp.local,hr@corp.local",manager@corp.local,audit@corp.local,alice@corp.local,494,0
+4441af9e8ba847a0aa3f17e5c663c3e3,2026-04-03 13:33:47,alice@corp.local,yxyuan-VirtualBox,bob@corp.local;hr@corp.local,manager@corp.local,audit@corp.local,alice@corp.local,474,0

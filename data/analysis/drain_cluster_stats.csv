@@ -1,0 +1,8 @@
+﻿cluster_id,template,log_count,first_seen,last_seen,latest_log,source,log_type
+C1,UNKNOWN_EVENT user=<USER> module=test action=custom_demo code=<NUM>,6,2026-04-02T13:33:27Z,2026-04-02T13:38:20Z,UNKNOWN_EVENT user=<USER> module=test action=custom_demo code=<NUM>,unknown_log_type,unknown
+C2,BAD_HTTP_FORMAT <FREE_TEXT> user=<USER> target=<HOST>,2,2026-04-02T13:33:27Z,2026-04-02T13:38:28Z,BAD_HTTP_FORMAT <FREE_TEXT> user=<USER> target=<HOST>,http_parse_failed,http
+C3,BAD_HTTP_FORMAT <FREE_TEXT> user=<USER> target=<HOST> status=<STATUS>,4,2026-04-02T13:33:27Z,2026-04-02T13:38:28Z,BAD_HTTP_FORMAT <FREE_TEXT> user=<USER> target=<HOST> status=<STATUS>,http_parse_failed,http
+C4,weird <FREE_TEXT> code=<NUM> host=<IP> ref=<NUM>,1,2026-04-02T13:33:27Z,2026-04-02T13:33:27Z,weird <FREE_TEXT> code=<NUM> host=<IP> ref=<NUM>,unknown_log_type,unknown
+C5,AUTH_FAILURE <FREE_TEXT> user=<USER> src=<IP> retry=<NUM>,1,2026-04-02T13:33:27Z,2026-04-02T13:33:27Z,AUTH_FAILURE <FREE_TEXT> user=<USER> src=<IP> retry=<NUM>,unknown_log_type,unknown
+C6,yxyuan-VirtualBox | reboot system boot <NUM>.<NUM>.<NUM>-<NUM>-generic <TS> still running,6,2026-04-02T16:38:09Z,2026-04-03T05:33:05Z,yxyuan-VirtualBox | reboot system boot <NUM>.<NUM>.<NUM>-<NUM>-generic <TS> still running,logon_parse_failed,logon
+C7,yxyuan-VirtualBox | reboot system boot <NUM>.<NUM>.<NUM>-<NUM>-generic <TS> - <TS> (<NUM>:<NUM>),6,2026-04-02T16:38:09Z,2026-04-03T05:33:05Z,yxyuan-VirtualBox | reboot system boot <NUM>.<NUM>.<NUM>-<NUM>-generic <TS> - <TS> (<NUM>:<NUM>),logon_parse_failed,logon

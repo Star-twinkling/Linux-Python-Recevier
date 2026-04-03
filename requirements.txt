@@ -1,0 +1,5 @@
+altair
+drain3==0.9.11
+Flask
+pandas
+streamlit
